@@ -1,0 +1,21 @@
+scenario,method,cov_pre,cov_post,width,inf_frac,dropped,never_recov,recov_steps
+abrupt_mean,Decay lambda=0.95 (preview),0.932,0.917,5.911,0.0,0.0,0.0,
+abrupt_mean,Decay lambda=0.99 (preview),0.901,0.838,5.335,0.0,1.0,0.0,122.0
+abrupt_mean,Split CP (kalibrasi beku),0.877,0.341,3.165,0.0,1.0,1.0,
+abrupt_mean,"Uniform, lambda=1",0.887,0.521,4.441,0.0,1.0,0.6,768.5
+abrupt_scale,Decay lambda=0.95 (preview),0.932,0.918,8.812,0.0,0.0,0.0,
+abrupt_scale,Decay lambda=0.99 (preview),0.901,0.833,7.53,0.0,1.0,0.0,139.0
+abrupt_scale,Split CP (kalibrasi beku),0.877,0.37,3.165,0.0,1.0,1.0,
+abrupt_scale,"Uniform, lambda=1",0.887,0.512,5.25,0.0,1.0,1.0,
+gradual_mean,Decay lambda=0.95 (preview),0.932,0.93,5.231,0.0,0.0,0.0,
+gradual_mean,Decay lambda=0.99 (preview),0.901,0.882,4.614,0.0,1.0,0.0,78.0
+gradual_mean,Split CP (kalibrasi beku),0.877,0.825,3.165,0.0,1.0,0.6,6.0
+gradual_mean,"Uniform, lambda=1",0.887,0.851,3.767,0.0,1.0,0.8,2.0
+stationary,Decay lambda=0.95 (preview),0.933,,3.887,0.0,0.0,0.0,
+stationary,Decay lambda=0.99 (preview),0.904,,3.42,0.0,0.0,0.0,
+stationary,Split CP (kalibrasi beku),0.879,,3.165,0.0,0.0,0.0,
+stationary,"Uniform, lambda=1",0.895,,3.3,0.0,0.0,0.0,
+variance_spike,Decay lambda=0.95 (preview),0.932,0.935,4.325,0.0,0.0,0.0,
+variance_spike,Decay lambda=0.99 (preview),0.901,0.902,3.824,0.0,1.0,0.0,102.0
+variance_spike,Split CP (kalibrasi beku),0.877,0.775,3.165,0.0,1.0,0.0,141.0
+variance_spike,"Uniform, lambda=1",0.887,0.815,3.462,0.0,1.0,0.0,130.0
